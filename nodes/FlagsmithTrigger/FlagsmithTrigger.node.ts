@@ -25,7 +25,6 @@ export class FlagsmithTrigger implements INodeType {
 		subtitle: 'on flag change',
 		description: 'Starts the workflow when a Flagsmith flag changes',
 		defaults: { name: 'Flagsmith Trigger' },
-		usableAsTool: true,
 		inputs: [],
 		outputs: [NodeConnectionTypes.Main],
 		credentials: [{ name: 'flagsmithAdminApi', required: true }],

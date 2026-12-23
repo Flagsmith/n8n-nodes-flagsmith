@@ -2,7 +2,7 @@
 
 How to run `n8n-nodes-flagsmith` in a local self-hosted n8n and exercise every operation plus the trigger end to end, before publishing.
 
-You will need a Flagsmith account (SaaS or self-hosted) with a test project and environment, and Node.js 22+.
+You will need a Flagsmith account (SaaS or self-hosted) with a test project and environment, and Node.js 24.15 or newer on the 24.x line, as `.nvmrc` pins.
 
 ## What you need from Flagsmith
 
